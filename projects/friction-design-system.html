@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friction Design System — Shanjeev S., Product Designer</title>
+  <meta name="description" content="Case study: Friction, a personal design system by Shanjeev S. — five-layer token architecture, two brands, four themes, 175 icons and documented components targeting WCAG 2.2 AA.">
+  <meta name="author" content="Shanjeev S.">
+  <meta name="theme-color" content="#F6F4EF">
+  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shanjeev S. — Product Designer">
+  <meta property="og:title" content="Friction Design System — Shanjeev S., Product Designer">
+  <meta property="og:description" content="Case study: Friction, a personal design system by Shanjeev S. — five-layer token architecture, two brands, four themes, 175 icons and documented components targeting WCAG 2.2 AA.">
+  <meta property="og:image" content="../assets/images/og-image.png">
+  <meta property="og:url" content="projects/friction-design-system.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Friction Design System — Shanjeev S., Product Designer">
+  <meta name="twitter:description" content="Case study: Friction, a personal design system by Shanjeev S. — five-layer token architecture, two brands, four themes, 175 icons and documented components targeting WCAG 2.2 AA.">
+  <meta name="twitter:image" content="../assets/images/og-image.png">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home<sup>01</sup></a></li>
+          <li><a href="../work.html" aria-current="page">Work<sup>02</sup></a></li>
+          <li><a href="../about.html">About<sup>03</sup></a></li>
+          <li><a href="../contact.html">Contact<sup>04</sup></a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle colour theme"><svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Site menu">
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu__links">
+        <li><a href="../index.html"><span>01</span>Home</a></li>
+        <li><a href="../work.html" aria-current="page"><span>02</span>Work</a></li>
+        <li><a href="../about.html"><span>03</span>About</a></li>
+        <li><a href="../contact.html"><span>04</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span class="mono">Product Designer · India</span>
+      <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="cs-hero container" aria-labelledby="cs-title">
+      <div class="cs-hero__top">
+        <ol class="breadcrumb mono">
+          <li><a href="../work.html">Work</a></li>
+          <li aria-current="page">Friction Design System</li>
+        </ol>
+        <span class="mono">Case study 03 / 04</span>
+      </div>
+      <div class="cs-hero__grid">
+        <span class="cs-hero__num">(03)</span>
+        <h1 class="h1 cs-hero__title" id="cs-title" data-reveal>Friction <em>Design System</em></h1>
+        <p class="lede cs-hero__lede reveal" style="--d:.1s">One system for enterprise products — tokens, themes and brands flow into components, patterns and responsive templates. Change a mode and every screen follows.</p>
+        <div class="cs-hero__status reveal" style="--d:.15s"><span class="status"><span class="status__dot" style="background:var(--accent);box-shadow:0 0 0 4px var(--accent-tint)"></span>Independent project</span></div>
+      </div>
+      <dl class="cs-meta reveal" style="--d:.2s">
+        <div><dt class="mono">Role</dt><dd>Sole designer</dd></div>
+        <div><dt class="mono">Type</dt><dd>Personal design system</dd></div>
+        <div><dt class="mono">Modes</dt><dd>2 brands · 4 themes · 4 breakpoints</dd></div>
+        <div><dt class="mono">Standards</dt><dd>Targets WCAG 2.2 AA</dd></div>
+      </dl>
+      <figure class="cs-cover reveal-mask">
+        <img src="../assets/images/friction/cover.webp" alt="The Friction Design System cover frame from Figma: the title, sample form and card components, and a token-driven blue-to-teal gradient." width="1600" height="1200" fetchpriority="high">
+      </figure>
+    </section>
+
+    <div class="container cs-layout">
+      <nav class="cs-toc" aria-label="Case study sections">
+        <span class="mono">Contents</span>
+        <ol>
+            <li><a href="#overview"><span>01</span>Overview</a></li>
+            <li><a href="#principles"><span>02</span>Principles</a></li>
+            <li><a href="#foundation"><span>03</span>Foundation</a></li>
+            <li><a href="#color"><span>04</span>Colour</a></li>
+            <li><a href="#typography"><span>05</span>Typography</a></li>
+            <li><a href="#spacing"><span>06</span>Spacing &amp; layout</a></li>
+            <li><a href="#icons"><span>07</span>Iconography</a></li>
+            <li><a href="#components"><span>08</span>Components</a></li>
+            <li><a href="#theming"><span>09</span>Theming</a></li>
+            <li><a href="#accessibility"><span>10</span>Accessibility</a></li>
+            <li><a href="#documentation"><span>11</span>Documentation</a></li>
+        </ol>
+      </nav>
+      <div class="cs-content">
+          <section class="cs-section" id="overview" aria-labelledby="overview-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">01 — Overview</span>
+              <h2 class="h2" id="overview-h">Overview</h2>
+            </header>
+            <div class="prose">
+              <p><strong>Friction</strong> is a personal design system I created independently, for enterprise web products on desktop, laptop, tablet and mobile.</p>
+              <p>It’s built in Figma on eight variable collections. Components only ever consume tokens, so changing a mode — brand, theme, breakpoint, motion or density — updates every component and every screen built from them. Each component ships with a full guide: when to use it, anatomy, variants, states, keyboard and ARIA, and a QA checklist.</p>
+            </div>
+            <div class="callout mt-4"><span class="mono">Independent project</span><span>Friction is personal work, designed entirely by me. It is put to work in <a class="link-underline" href="matrix.html" style="color:var(--accent-ink)">Matrix</a>, a project management app built entirely from Friction’s components and shown in the Matrix brand mode.</span></div>
+          </section>
+
+          <section class="cs-section" id="principles" aria-labelledby="principles-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">02 — Principles</span>
+              <h2 class="h2" id="principles-h">Ten non-negotiables.</h2>
+            </header>
+            <div class="prose" style="margin-bottom:1.5rem"><p>Every token, component and pattern is reviewed against them.</p></div>
+            <ul class="goals" role="list"><li><div><strong>01 · Enterprise-grade</strong><span>Every decision is documented and reviewable. Nothing ships without an owner.</span></div></li><li><div><strong>02 · Token-driven</strong><span>No hard-coded values. Components consume component or semantic tokens only — never primitives.</span></div></li><li><div><strong>03 · Scalable</strong><span>Layered tokens let me add brands, themes and components without rewriting existing ones.</span></div></li><li><div><strong>04 · Reusable</strong><span>Build once as a component, compose everywhere through instances, properties and slots.</span></div></li><li><div><strong>05 · Accessible</strong><span>WCAG 2.2 AA: 4.5:1 text, 3:1 UI, visible focus, 24px minimum targets (44px comfortable), reduced motion.</span></div></li><li><div><strong>06 · Responsive</strong><span>Shared breakpoints. Components adapt to them — they never invent their own.</span></div></li><li><div><strong>07 · Multi-brand</strong><span>Brand identity lives in one collection. Switching the Brand mode re-brands every component.</span></div></li><li><div><strong>08 · Multi-theme</strong><span>Light and Dark are designed separately, plus High Contrast Light and High Contrast Dark.</span></div></li><li><div><strong>09 · Developer-friendly</strong><span>Every variable ships a --fds- CSS custom property through code syntax.</span></div></li><li><div><strong>10 · Maintainable</strong><span>Clear ownership, and deprecation before deletion.</span></div></li></ul>
+          </section>
+
+          <section class="cs-section" id="foundation" aria-labelledby="foundation-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">03 — Foundation</span>
+              <h2 class="h2" id="foundation-h">Tokens flow in one direction.</h2>
+            </header>
+            <div class="prose"><p>Values move through five layers, and each layer only references the layers beneath it: raw primitives, brand mapping, semantic intent, component decisions, then the components themselves. Designers only see collections 03–08 in pickers; primitives and brand stay hidden.</p>
+            <p>Five independent mode axes — 2 brands × 4 themes × 4 breakpoints × 2 motion × 2 density — give 128 renditions with zero duplication.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/token-flow.webp" alt="Token flow diagram: 01 Primitives, then 02 Brand, then 03–05 and 07 Semantic, then 06 Component, then the components that consume them." width="1440" height="290" loading="lazy" decoding="async"></div>
+              <figcaption><span>Token flow — from color/blue/600 to a button’s fill.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/collections.webp" alt="Collection map table listing eight variable collections with their modes, layer, variable count and purpose, followed by the five mode axes." width="1440" height="1040" loading="lazy" decoding="async"></div>
+              <figcaption><span>Collection map — eight collections and five mode axes.</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="color" aria-labelledby="color-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">04 — Colour</span>
+              <h2 class="h2" id="color-h">Colour with a job to do.</h2>
+            </header>
+            <div class="prose"><p>Primitive ramps are raw material: 11 ramps × 11 steps, plus white, black and alpha overlays. Brand maps ramps to roles, and Theme turns roles into intent. Components apply only theme tokens, named <code>color/{category}/{role}/{state}</code> — never primitives.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/colors-primitives.webp" alt="Primitive palette: neutral, brand and status colour ramps from 50 to 950 with hex values." width="1440" height="1310" loading="lazy" decoding="async"></div>
+              <figcaption><span>Primitive palette — the raw ramps, hidden from pickers.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/colors-semantic.webp" alt="Semantic colour tokens previewed side by side in the light theme and the dark theme." width="1440" height="990" loading="lazy" decoding="async"></div>
+              <figcaption><span>Semantic colours — the same token names, resolved for Light and Dark.</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="typography" aria-labelledby="typography-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">05 — Typography</span>
+              <h2 class="h2" id="typography-h">Inter, fully tokenised.</h2>
+            </header>
+            <div class="prose"><p><strong>Inter</strong> is the Friction typeface, with <strong>JetBrains Mono</strong> for code. Every text style is tokenised: family and heading weight come from Brand, size and line-height per breakpoint from Responsive, and weight and letter-spacing per role from Semantic.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/type-scale.webp" alt="Type scale from Display Large to Heading H6, each with its token name and specs, shown at desktop and mobile sizes." width="1440" height="1300" loading="lazy" decoding="async"></div>
+              <figcaption><span>Type scale — each style resolved at desktop (left) and mobile (right).</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="spacing" aria-labelledby="spacing-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">06 — Spacing &amp; layout</span>
+              <h2 class="h2" id="spacing-h">A predictable rhythm.</h2>
+            </header>
+            <div class="prose"><p>Spacing uses a 4px base unit. Radius, border width, opacity, shadows, elevation, focus, motion and breakpoints are all tokens too. Components are fluid: layout adapts through the Responsive collection, never through component-specific breakpoints.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/spacing.webp" alt="Spacing scale from space/none to space/4xl, from 0 to 96 pixels, with what each step is used for." width="1440" height="520" loading="lazy" decoding="async"></div>
+              <figcaption><span>Spacing — one scale for padding and gaps everywhere.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/elevation.webp" alt="Elevation levels from flat to toast in light and dark themes, with effect style, surface and z-index tokens." width="1440" height="850" loading="lazy" decoding="async"></div>
+              <figcaption><span>Elevation — in Dark, the surface carries most of the elevation.</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="icons" aria-labelledby="icons-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">07 — Iconography</span>
+              <h2 class="h2" id="icons-h">One grid, two styles.</h2>
+            </header>
+            <div class="prose"><p>175 icons in two styles — Outline (from Lucide) and Filled (from Phosphor) — redrawn to one 24px grid. Size comes from tokens and colour from semantic icon tokens, and swapping style never changes the layout.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/icon-library.webp" alt="Icon library with outline and filled pairs grouped by category: navigation, action and status." width="1440" height="1230" loading="lazy" decoding="async"></div>
+              <figcaption><span>Icon library — grouped by category, outline and filled side by side.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="components" aria-labelledby="components-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">08 — Components</span>
+              <h2 class="h2" id="components-h">Every variant, every state.</h2>
+            </header>
+            <div class="prose" style="margin-bottom:2rem"><p>Each component is built once with properties for every variant, size and state. <strong>Button</strong> has 72 variants: four types (primary, secondary, tertiary, destructive) × three sizes × six states (default, hover, pressed, focus, disabled, loading). <strong>Input</strong> has 24: eight states across three sizes, and its field anatomy is shared by Textarea, Select, Search, Number Input and the date and time pickers.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/button-variants.webp" alt="Button component sheet: primary, secondary, tertiary and destructive buttons in three sizes, across default, hover, pressed, focus, disabled and loading states." width="806" height="984" loading="lazy" decoding="async"></div>
+              <figcaption><span>Button — 4 types × 3 sizes × 6 states.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/input-states.webp" alt="Input component sheet in three sizes and eight states: default, hover, focus, filled, disabled, read-only, error and success." width="1396" height="828" loading="lazy" decoding="async"></div>
+              <figcaption><span>Input — default, hover, focus, filled · disabled, read-only, error, success.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/accordion.webp" alt="Accordion component in contained and flush styles, with one panel expanded." width="1216" height="326" loading="lazy" decoding="async"></div>
+              <figcaption><span>Accordion — contained and flush.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/navbar.webp" alt="Navbar component in desktop, tablet and mobile modes." width="1488" height="352" loading="lazy" decoding="async"></div>
+              <figcaption><span>Navbar — one component, adapting through responsive booleans.</span></figcaption>
+            </figure>
+            <h3 class="h4 mt-4" style="margin-bottom:1rem">Try it — a live specimen</h3>
+            <div class="fds" data-fds>
+              <div class="fds-controls">
+                <div class="seg" role="group" aria-label="Preview theme"><button type="button" data-set="theme:light" aria-pressed="true">Light</button><button type="button" data-set="theme:dark" aria-pressed="false">Dark</button></div>
+                <div class="seg" role="group" aria-label="Brand mode"><button type="button" data-set="brand:friction" aria-pressed="true">Friction</button><button type="button" data-set="brand:matrix" aria-pressed="false">Matrix</button></div>
+              </div>
+              <div class="fds-stage" data-stage-theme="light">
+                <div class="fds-row">
+                  <span class="fds-label">Buttons · variants</span>
+                  <button class="fds-btn" type="button">Primary</button>
+                  <button class="fds-btn fds-btn--secondary" type="button">Secondary</button>
+                  <button class="fds-btn fds-btn--tertiary" type="button">Tertiary</button>
+                  <button class="fds-btn fds-btn--sm" type="button">Small</button>
+                  <button class="fds-btn" type="button" disabled>Disabled</button>
+                </div>
+                <div class="fds-row">
+                  <span class="fds-label">Inputs · states</span>
+                  <label class="fds-input">Asset name<input type="text" placeholder="Enter a name"><small>Helper text sits below the field.</small></label>
+                  <label class="fds-input fds-input--error">Serial number<input type="text" value="ST91-00" aria-invalid="true"><small>Serial number must be 12 characters.</small></label>
+                </div>
+                <div class="fds-row">
+                  <span class="fds-label">Switches · badges</span>
+                  <button class="fds-switch" type="button" role="switch" aria-checked="true" aria-label="Notifications"></button>
+                  <button class="fds-switch" type="button" role="switch" aria-checked="false" aria-label="Maintenance mode"></button>
+                  <span class="fds-badge fds-badge--brand">Brand</span>
+                  <span class="fds-badge fds-badge--ok">Online</span>
+                  <span class="fds-badge fds-badge--warn">Pending</span>
+                  <span class="fds-badge fds-badge--err">Offline</span>
+                </div>
+                <div class="fds-row">
+                  <span class="fds-label">Alert · cards</span>
+                  <div class="fds-alert" role="note"><div><strong>Tokens drive everything here.</strong><span>Switch the theme, brand or typeface — the components don’t change, only the tokens do.</span></div></div>
+                  <div class="fds-card"><strong>Card title</strong><span>Supporting description using the secondary text token.</span><div class="fds-row" style="margin-top:.5rem"><button class="fds-btn fds-btn--sm" type="button">Action</button></div></div>
+                  <div class="fds-card"><strong>Card title</strong><span>Borders, radius and spacing all come from tokens.</span><div class="fds-row" style="margin-top:.5rem"><button class="fds-btn fds-btn--sm fds-btn--secondary" type="button">Action</button></div></div>
+                </div>
+              </div>
+            </div>
+            <p class="muted mt-2" style="font-size:.85rem">A simplified specimen built for this page with Friction’s real brand colours and typefaces. Switching brand changes colour and font together, like the Brand mode in Figma.</p>
+          </section>
+
+          <section class="cs-section" id="theming" aria-labelledby="theming-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">09 — Theming</span>
+              <h2 class="h2" id="theming-h">Four themes, two brands.</h2>
+            </header>
+            <div class="prose"><p>Light, Dark, High Contrast Light and High Contrast Dark are designed separately. Dark mode isn’t an inversion: surfaces get lighter to show elevation, the canvas avoids pure black, and actions shift to tones that stay bright without glaring.</p>
+            <p>Brand is its own collection. <strong>Friction</strong> (blue, Inter) and <strong>Matrix</strong> (pink, IBM Plex Sans) each map primary, secondary, accent and neutral ramps, fonts, heading weight, radius and shadow geometry. Switching the Brand mode re-brands every component.</p></div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/dark-mode.webp" alt="Six cards explaining how dark mode differs from light: elevation by lightness, no pure black, tonal actions, quiet subtle fills, softer accents and stronger shadows." width="1440" height="495" loading="lazy" decoding="async"></div>
+              <figcaption><span>Dark mode — designed, not inverted.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/colors-brands.webp" alt="Brand palettes: Friction with blue, teal, violet and slate ramps; Matrix with pink, amber, teal and slate ramps." width="1440" height="970" loading="lazy" decoding="async"></div>
+              <figcaption><span>Brand palettes — Friction and Matrix map the same four roles.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/type-brands.webp" alt="The same heading, section heading and body styles rendered in Friction with Inter and in Matrix with IBM Plex Sans." width="1440" height="520" loading="lazy" decoding="async"></div>
+              <figcaption><span>Brand typography — same styles; family and heading weight switch.</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="accessibility" aria-labelledby="accessibility-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">10 — Accessibility</span>
+              <h2 class="h2" id="accessibility-h">WCAG 2.2 AA, built into the tokens.</h2>
+            </header>
+            <ol class="decisions" role="list">
+              <li class="decision"><h3>Contrast</h3><p>Every text and background token pair targets 4.5:1, and UI boundaries 3:1. Contrast is checked for every brand × theme combination.</p></li>
+              <li class="decision"><h3>Visible focus</h3><p>A focus ring with a 3px halo on every interactive component, with a danger variant for destructive actions.</p></li>
+              <li class="decision"><h3>Target size</h3><p>A 24px minimum target everywhere, and a 44px comfortable target on touch breakpoints.</p></li>
+              <li class="decision"><h3>Reduced motion</h3><p>The Motion collection has a Reduced mode that keeps short fades and removes travel, scale and looping decoration.</p></li>
+              <li class="decision"><h3>Not colour alone</h3><p>Feedback tokens always pair with an icon and text; selected states pair colour with a border or indicator.</p></li>
+            </ol>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/a11y.webp" alt="Accessibility foundations table: contrast, focus visibility, touch targets, readability, keyboard, motion and colour alone, each mapped to WCAG criteria." width="1440" height="740" loading="lazy" decoding="async"></div>
+              <figcaption><span>Accessibility foundations — each mapped to WCAG criteria.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/contrast.webp" alt="Contrast audit table: token pairs with their minimum ratio and computed contrast for each brand and theme." width="1440" height="760" loading="lazy" decoding="async"></div>
+              <figcaption><span>Contrast audit — computed from resolved tokens for every brand and theme.</span></figcaption>
+            </figure>
+            <p class="muted mt-2" style="font-size:.85rem">These are design targets checked in the Figma file, not a formal conformance audit.</p>
+          </section>
+
+          <section class="cs-section" id="documentation" aria-labelledby="documentation-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">11 — Documentation</span>
+              <h2 class="h2" id="documentation-h">A system is only as good as its docs.</h2>
+            </header>
+            <div class="prose"><p>Every component has a guide written for designers, developers, product and QA — the same structure each time, so it’s quick to find what you need.</p></div>
+            <div class="role-grid mt-4">
+              <div class="role-card"><span class="mono">Every component guide</span><ul><li>When to use, and when not to</li><li>Anatomy</li><li>Usage and where it’s composed</li><li>Variants &amp; properties</li><li>States</li></ul></div>
+              <div class="role-card role-card--soft"><span class="mono">…and</span><ul><li>Keyboard &amp; ARIA</li><li>Responsive behaviour &amp; accessibility</li><li>Content guidance</li><li>Do &amp; don’t, with examples</li><li>QA checklist</li></ul></div>
+            </div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/friction/guide-button.webp" alt="The Button component guide: when to use, anatomy, usage, variants and properties, states, and keyboard and ARIA." width="1440" height="2000" loading="lazy" decoding="async"></div>
+              <figcaption><span>Button guide — the same structure for every component.</span><span class="mono">From the Figma file</span></figcaption>
+            </figure>
+          </section>
+      </div>
+    </div>
+
+    <div class="container">
+      <a class="next-project" href="matrix.html">
+        <span class="next-project__label"><span class="mono">Next case study</span><span class="mono">(04)</span></span>
+        <span class="next-project__title">Matrix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__intro">
+          <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
+          <p>Product Designer working across enterprise UX, IoT products and design systems — making complex products feel simple.</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Sitemap</span>
+          <ul>
+            <li><a class="link-underline" href="../index.html">Home</a></li>
+            <li><a class="link-underline" href="../work.html">Work</a></li>
+            <li><a class="link-underline" href="../about.html">About</a></li>
+            <li><a class="link-underline" href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Case studies</span>
+          <ul>
+            <li><a class="link-underline" href="../projects/assetiq-installation.html">AssetiQ 3.0</a></li>
+            <li><a class="link-underline" href="../projects/assetiq-ecosystem.html">AssetiQ Ecosystem</a></li>
+            <li><a class="link-underline" href="../projects/friction-design-system.html">Friction</a></li>
+            <li><a class="link-underline" href="../projects/matrix.html">Matrix</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Elsewhere</span>
+          <ul>
+            <li><a class="link-underline" data-link="email" data-pending-label="Email not added yet" aria-disabled="true">Email</a></li>
+            <li><a class="link-underline" data-link="linkedin" data-pending-label="LinkedIn not added yet" aria-disabled="true">LinkedIn</a></li>
+            <li><a class="link-underline" data-link="github" data-pending-label="GitHub not added yet" aria-disabled="true">GitHub</a></li>
+            <li><a class="link-underline" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="wordmark" aria-hidden="true">Shanjeev S<span>.</span></p>
+      <div class="site-footer__bottom">
+        <span class="mono">© <span data-year>2026</span> Shanjeev S.</span>
+        <span class="mono">Designed &amp; built with HTML, CSS, JS + Claude Code</span>
+        <span class="mono">Product screens use sample data</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
+  <div id="live-region" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/interactions.js"></script>
+</body>
+</html>
