@@ -52,8 +52,10 @@
     if (value) el.textContent = pretty[key] ? pretty[key](value) : value;
   });
 
+  // [data-show-if="key"]: shown only when that value is set. Elements can start
+  // with the hidden attribute so nothing flashes before this runs.
   document.querySelectorAll("[data-show-if]").forEach((el) => {
-    if (!(cfg[el.dataset.showIf] || "").trim()) el.hidden = true;
+    el.hidden = !(cfg[el.dataset.showIf] || "").trim();
   });
 
   // Availability label (hero)

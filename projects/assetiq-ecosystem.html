@@ -7,17 +7,17 @@
   <meta name="description" content="Case study: product design contributions across the AssetiQ enterprise IoT ecosystem — administration, LiftiQ, ReeferiQ, TankiQ, FlowiQ, CloudiQ and notifications.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
   <meta property="og:title" content="AssetiQ Enterprise Ecosystem — Shanjeev S., Product Designer">
   <meta property="og:description" content="Case study: product design contributions across the AssetiQ enterprise IoT ecosystem — administration, LiftiQ, ReeferiQ, TankiQ, FlowiQ, CloudiQ and notifications.">
-  <meta property="og:image" content="../assets/images/og-image.png">
-  <meta property="og:url" content="projects/assetiq-ecosystem.html">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/projects/assetiq-ecosystem.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AssetiQ Enterprise Ecosystem — Shanjeev S., Product Designer">
   <meta name="twitter:description" content="Case study: product design contributions across the AssetiQ enterprise IoT ecosystem — administration, LiftiQ, ReeferiQ, TankiQ, FlowiQ, CloudiQ and notifications.">
-  <meta name="twitter:image" content="../assets/images/og-image.png">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
   <script>
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
 </head>
@@ -42,10 +42,10 @@
       <a class="brand" href="../index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="../index.html">Home<sup>01</sup></a></li>
-          <li><a href="../work.html" aria-current="page">Work<sup>02</sup></a></li>
-          <li><a href="../about.html">About<sup>03</sup></a></li>
-          <li><a href="../contact.html">Contact<sup>04</sup></a></li>
+          <li><a href="../index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="../work.html" aria-current="page">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="../about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="../contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -114,7 +114,14 @@
         </ol>
       </nav>
       <div class="cs-content">
-          <section class="cs-section" id="overview" aria-labelledby="overview-h">
+          <dl class="cs-glance reveal" aria-label="At a glance">
+            <div class="cs-glance__title"><span class="mono">At a glance</span><span class="mono">AssetiQ Ecosystem</span></div>
+            <div><dt class="mono">Challenge</dt><dd>A family of monitoring apps — tanks, reefers, lift stations, water systems — that should feel like one product.</dd></div>
+            <div><dt class="mono">My role</dt><dd>Screen design, workflows, UI/UX improvements and documentation as part of the product team. Collaborative work.</dd></div>
+            <div><dt class="mono">What’s inside</dt><dd>Shared patterns across apps: fleet dashboards, digital twins, trends, commands and maps — plus before/after iterations.</dd></div>
+            <div><dt class="mono">Status</dt><dd>Ongoing product work at Hash8.io. Real product screens with names and addresses replaced by sample data.</dd></div>
+          </dl>
+                    <section class="cs-section" id="overview" aria-labelledby="overview-h">
             <header class="cs-section__head reveal">
               <span class="cs-section__num">01 — Overview</span>
               <h2 class="h2" id="overview-h">Overview</h2>
@@ -424,6 +431,10 @@
     </div>
 
     <div class="container">
+      <nav class="cs-pager" aria-label="More case studies">
+        <a href="assetiq-installation.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Previous · AssetiQ 3.0</a>
+        <a href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>All work</a>
+      </nav>
       <a class="next-project" href="friction-design-system.html">
         <span class="next-project__label"><span class="mono">Next case study</span><span class="mono">(03)</span></span>
         <span class="next-project__title">Friction Design System <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>

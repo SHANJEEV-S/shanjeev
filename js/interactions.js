@@ -188,3 +188,171 @@
     });
   }
 })();
+
+/* ==========================================================================
+   Case-study helpers — reading progress, phone/tablet contents, lightbox
+   ========================================================================== */
+(function () {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- 1. Reading progress (case studies only) ---------- */
+  const content = document.querySelector(".cs-content");
+  if (content) {
+    const bar = document.createElement("div");
+    bar.className = "read-progress";
+    bar.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bar);
+    let ticking = false;
+    const update = () => {
+      const r = content.getBoundingClientRect();
+      const total = r.height - window.innerHeight * 0.6;
+      const p = Math.min(1, Math.max(0, -r.top / Math.max(1, total)));
+      bar.style.setProperty("--p", p.toFixed(4));
+      ticking = false;
+    };
+    window.addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(update); ticking = true; } }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  }
+
+  /* ---------- 2. Contents for tablet and phone (built from the sidebar list) ---------- */
+  const toc = document.querySelector(".cs-toc");
+  if (toc && content) {
+    const links = [...toc.querySelectorAll("a[href^='#']")];
+    const details = document.createElement("details");
+    details.className = "cs-toc-mobile";
+    const summary = document.createElement("summary");
+    summary.innerHTML = '<span><span class="mono">Contents · </span><span data-toc-current></span></span>';
+    details.appendChild(summary);
+    const ol = document.createElement("ol");
+    links.forEach((a) => {
+      const li = document.createElement("li");
+      const copy = a.cloneNode(true);
+      copy.classList.remove("is-active");
+      copy.removeAttribute("aria-current");
+      li.appendChild(copy);
+      ol.appendChild(li);
+    });
+    details.appendChild(ol);
+    content.prepend(details);
+    const current = summary.querySelector("[data-toc-current]");
+    const label = (a) => (a.textContent || "").replace(/^\s*\d+\s*/, "").trim();
+    current.textContent = links[0] ? label(links[0]) : "";
+    ol.addEventListener("click", (e) => { if (e.target.closest("a")) details.open = false; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && details.open) { details.open = false; summary.focus(); } });
+
+    if ("IntersectionObserver" in window) {
+      const mobileLinks = [...ol.querySelectorAll("a")];
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (!en.isIntersecting) return;
+          const id = "#" + en.target.id;
+          mobileLinks.forEach((m) => {
+            const on = m.getAttribute("href") === id;
+            m.classList.toggle("is-active", on);
+            if (on) { m.setAttribute("aria-current", "true"); current.textContent = label(m); } else m.removeAttribute("aria-current");
+          });
+        });
+      }, { rootMargin: "-35% 0px -60% 0px" });
+      links.forEach((a) => { const s = document.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
+    }
+  }
+
+  /* ---------- 3. Lightbox: open any case-study screen full size ---------- */
+  const imgs = [...document.querySelectorAll(".cs-cover img, .cs-content img")].filter((img) => !img.closest("a, button, .fds"));
+  if (!imgs.length || typeof HTMLDialogElement === "undefined") return;
+
+  const icon = (d) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${d}</svg>`;
+  const dlg = document.createElement("dialog");
+  dlg.className = "lightbox";
+  dlg.setAttribute("aria-label", "Image viewer");
+  dlg.innerHTML =
+    '<div class="lightbox__bar"><span data-lb-count></span><div class="lightbox__actions">' +
+    '<button class="lightbox__btn" type="button" data-lb-zoom aria-label="Zoom to full size" title="Zoom (Z)">' + icon('<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>') + "</button>" +
+    '<button class="lightbox__btn" type="button" data-lb-close aria-label="Close" title="Close (Esc)">' + icon('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>') + "</button>" +
+    "</div></div>" +
+    '<div class="lightbox__stage"><img alt=""></div>' +
+    '<p class="lightbox__caption" data-lb-caption></p>' +
+    '<button class="lightbox__btn lightbox__nav lightbox__nav--prev" type="button" data-lb-prev aria-label="Previous image" title="Previous (←)">' + icon('<path d="m15 18-6-6 6-6"/>') + "</button>" +
+    '<button class="lightbox__btn lightbox__nav lightbox__nav--next" type="button" data-lb-next aria-label="Next image" title="Next (→)">' + icon('<path d="m9 18 6-6-6-6"/>') + "</button>";
+  document.body.appendChild(dlg);
+
+  const big = dlg.querySelector(".lightbox__stage img");
+  const cap = dlg.querySelector("[data-lb-caption]");
+  const count = dlg.querySelector("[data-lb-count]");
+  const zoomBtn = dlg.querySelector("[data-lb-zoom]");
+  const prevBtn = dlg.querySelector("[data-lb-prev]");
+  const nextBtn = dlg.querySelector("[data-lb-next]");
+  let index = 0, opener = null;
+
+  const captionFor = (img) => {
+    const fig = img.closest("figure");
+    const fc = fig && fig.querySelector("figcaption");
+    // Captions are often a title span + a description span: join them readably
+    const parts = fc ? (fc.children.length ? [...fc.children].map((c) => c.textContent) : [fc.textContent]) : [];
+    const text = parts.map((t) => t.replace(/\s+/g, " ").trim()).filter(Boolean).join(" — ");
+    return text || img.alt || "";
+  };
+  const setZoom = (on) => {
+    dlg.classList.toggle("is-zoomed", on);
+    zoomBtn.setAttribute("aria-pressed", String(on));
+    zoomBtn.setAttribute("aria-label", on ? "Fit to screen" : "Zoom to full size");
+  };
+  const show = (i) => {
+    index = (i + imgs.length) % imgs.length;
+    const src = imgs[index];
+    setZoom(false);
+    big.src = src.currentSrc || src.src;
+    big.alt = src.alt || "";
+    cap.textContent = captionFor(src);
+    count.textContent = imgs.length > 1 ? `${index + 1} / ${imgs.length}` : "";
+    prevBtn.hidden = nextBtn.hidden = imgs.length < 2;
+    dlg.querySelector(".lightbox__stage").scrollTo(0, 0);
+  };
+  const open = (i) => {
+    opener = imgs[i];
+    show(i);
+    document.documentElement.classList.add("lightbox-open");
+    dlg.showModal();
+    dlg.querySelector("[data-lb-close]").focus();
+  };
+  const close = () => dlg.close();
+  dlg.addEventListener("close", () => {
+    document.documentElement.classList.remove("lightbox-open");
+    big.removeAttribute("src");
+    if (opener) opener.focus({ preventScroll: true });
+  });
+
+  imgs.forEach((img, i) => {
+    img.classList.add("zoomable");
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-haspopup", "dialog");
+    img.setAttribute("aria-label", "Open image full size" + (img.alt ? ": " + img.alt : ""));
+    img.addEventListener("click", () => open(i));
+    img.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); } });
+  });
+
+  dlg.querySelector("[data-lb-close]").addEventListener("click", close);
+  prevBtn.addEventListener("click", () => show(index - 1));
+  nextBtn.addEventListener("click", () => show(index + 1));
+  zoomBtn.addEventListener("click", () => setZoom(!dlg.classList.contains("is-zoomed")));
+  big.addEventListener("click", () => setZoom(!dlg.classList.contains("is-zoomed")));
+  // Click on the dark area (not the image or controls) closes
+  dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.classList.contains("lightbox__stage")) close(); });
+  dlg.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { e.preventDefault(); show(index + 1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); show(index - 1); }
+    else if (e.key === "z" || e.key === "Z") setZoom(!dlg.classList.contains("is-zoomed"));
+  });
+  // Swipe left/right on touch screens (ignored while zoomed, so panning works)
+  let sx = null;
+  dlg.addEventListener("touchstart", (e) => { sx = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  dlg.addEventListener("touchend", (e) => {
+    if (sx === null || dlg.classList.contains("is-zoomed")) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
+    sx = null;
+  }, { passive: true });
+  if (reduce) dlg.classList.add("no-motion");
+})();

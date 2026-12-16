@@ -181,3 +181,41 @@
   .screens-pair { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .reuse__row { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1.25rem; }
 }
+
+/* ==========================================================================
+   UX review fixes (Dec 2026)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .capabilities { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  /* Hero: headline → intro + buttons → portrait, so the buttons sit in the first screen */
+  .hero__body { grid-row: 2; }
+  .hero__portrait.portrait--blend { grid-row: 3; max-width: 340px; }
+  .hero__facts { grid-row: 4; }
+  .portrait--blend .portrait__badge, .portrait__badge { width: 72px; height: 72px; right: 0; top: 10%; }
+
+  /* Light display weights look frail on small, low-density screens */
+  .display, .h1, .h2, .h3 { font-weight: 360; }
+
+  .cs-glance { grid-template-columns: 1fr; }
+  .cs-glance > div:nth-child(odd) { border-right: 0; }
+  .cs-glance > div:nth-last-child(2) { border-bottom: 1px solid var(--border); }
+
+  .contrib { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  /* Less dead space between sections on phones */
+  :root { --section: 3.75rem; }
+  .section-head { margin-bottom: 2rem; }
+
+  /* Footer: two columns instead of one long list */
+  .site-footer__col { grid-column: span 6; }
+  .site-footer__col:last-of-type { grid-column: 1 / -1; }
+  .site-footer__col:last-of-type ul { flex-direction: row; flex-wrap: wrap; gap: .5rem 1.5rem; }
+  .wordmark { font-size: 21vw; }
+
+  .contact-row__value { font-size: clamp(1.15rem, 5.6vw, 1.6rem); }
+}
