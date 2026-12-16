@@ -7,17 +7,17 @@
   <meta name="description" content="About Shanjeev S. — a Product Designer at Hash8.io working across enterprise IoT products, application workflows, UI/UX and design systems.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
   <meta property="og:title" content="About — Shanjeev S., Product Designer">
   <meta property="og:description" content="About Shanjeev S. — a Product Designer at Hash8.io working across enterprise IoT products, application workflows, UI/UX and design systems.">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <meta property="og:url" content="about.html">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/about.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About — Shanjeev S., Product Designer">
   <meta name="twitter:description" content="About Shanjeev S. — a Product Designer at Hash8.io working across enterprise IoT products, application workflows, UI/UX and design systems.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <script>
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -42,10 +42,10 @@
       <a class="brand" href="index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html">Home<sup>01</sup></a></li>
-          <li><a href="work.html">Work<sup>02</sup></a></li>
-          <li><a href="about.html" aria-current="page">About<sup>03</sup></a></li>
-          <li><a href="contact.html">Contact<sup>04</sup></a></li>
+          <li><a href="index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="work.html">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="about.html" aria-current="page">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -87,7 +87,7 @@
           <div class="portrait__frame" data-img-box>
             <img src="assets/images/shanjeev-portrait.webp" alt="Portrait of Shanjeev S." width="960" height="1200" loading="lazy" decoding="async" data-placeholder="Portrait placeholder — add assets/images/shanjeev-portrait.webp">
           </div>
-          <figcaption class="portrait__caption"><span class="mono">Fig. 02</span><span class="mono">Hash8.io, since 2023</span></figcaption>
+          <figcaption class="portrait__caption"><span class="mono">Hash8.io, since 2023</span></figcaption>
         </figure>
         <div class="about-hero__intro reveal" style="--d:.15s">
           <p>I’m Shanjeev — a product designer based in India. I started my professional journey at <strong>Hash8.io in August 2023</strong> as an IoT Engineer Trainee.</p>
@@ -119,7 +119,7 @@
     </section>
 
     <!-- Timeline -->
-    <section class="section section--alt" aria-labelledby="career-title">
+    <section class="section section--alt" id="career" aria-labelledby="career-title">
       <div class="container">
         <div class="section-head">
           <div class="section-head__label"><span class="index-num">§ 02</span><span class="mono">Career timeline</span></div>
@@ -127,9 +127,9 @@
         </div>
         <ol class="timeline" role="list">
           <li class="timeline__item reveal">
-            <span class="timeline__date">14 Aug 2023</span>
-            <h3 class="timeline__role">IoT Engineer Trainee, Hash8.io</h3>
-            <p class="timeline__note">Approximately 6.5 months of internship training with a stipend.</p>
+            <span class="timeline__date">Aug 2023</span>
+            <h3 class="timeline__role">Joined Hash8.io as IoT Engineer Trainee</h3>
+            <p class="timeline__note">About six and a half months of training, learning the platform from the device up.</p>
           </li>
           <li class="timeline__item reveal">
             <span class="timeline__date">Apr 2024</span>
@@ -137,9 +137,9 @@
             <p class="timeline__note">Hash8.io</p>
           </li>
           <li class="timeline__item reveal">
-            <span class="timeline__date">2023 — Present</span>
+            <span class="timeline__date">Now</span>
             <h3 class="timeline__role">Product design &amp; AI-assisted application development</h3>
-            <p class="timeline__note">Enterprise IoT product design, application workflows, design documentation and design systems — now also building applications with Claude Code.</p>
+            <p class="timeline__note">Enterprise IoT product design since 2023 — application workflows, design documentation and design systems — and now building applications with Claude Code.</p>
           </li>
         </ol>
       </div>
@@ -182,7 +182,7 @@
           <div class="tool reveal" style="--d:.1s"><span class="mono">Code</span><strong>HTML &amp; CSS</strong><p>Semantic, responsive markup and styling — including this site.</p></div>
           <div class="tool reveal" style="--d:.15s"><span class="mono">Code</span><strong>TypeScript &amp; JavaScript</strong><p>Practical experience building interactive interfaces.</p></div>
         </div>
-        <div class="resume-band mt-6 reveal">
+        <div class="resume-band mt-6 reveal" data-show-if="resume" hidden>
           <div>
             <span class="mono">Resume</span>
             <p class="h3 mt-1">Want the full picture?</p>

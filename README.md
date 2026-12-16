@@ -13,9 +13,9 @@ npx serve .        # or: python3 -m http.server
 ## Add your details: `js/config.js`
 
 Email, LinkedIn, GitHub, resume and the optional hero status label all live in **one file**.
-While a value is empty, the site shows a "coming soon" state instead of a dead link. Fill it in and every page updates.
+While a value is empty, the site shows a "coming soon" state instead of a dead link (Resume links are hidden entirely). Fill it in and every page updates.
 
-- **Resume:** put the PDF at e.g. `assets/resume/shanjeev-s-resume.pdf` and set `resume` to that path.
+- **Resume:** put the PDF at e.g. `assets/resume/shanjeev-s-resume.pdf` and set `resume` to that path. Until then every Resume button, link and row is hidden; they all appear once the path is set.
 - **Status label:** set `availability.enabled: true` only when it is true.
 - **Copy-email** button on the Contact page appears automatically once `email` is set.
 
@@ -56,10 +56,10 @@ A static site: no build step, no framework. Step-by-step instructions are in **D
 
 What's set up for Pages:
 - `.nojekyll`: Pages serves the files exactly as they are, without running Jekyll.
-- `404.html`: styled not-found page. It uses `<base href="/">`, so it works at any URL depth on a domain root (`username.github.io` or a custom domain). For a project site (`username.github.io/REPO/`), change it to `/REPO/`.
+- `404.html`: styled not-found page that works at any URL depth. A small script sets `<base>` to `/shanjeev_s/` on the current project-site address and to `/` on a user site or custom domain. If the repo is renamed, change `REPO` in that script.
 - `robots.txt`: allows indexing. Add the `Sitemap:` line once the domain is final.
 - `.gitignore`: keeps the source exports (`assets/Matrix/`, `assets/Friction/`, `assets/AssetiQ Ecosystem/`) and the original portrait files out of the repo. Only `assets/images/` is published.
 
-Once the final address is known, update `og:url` and `og:image` to absolute URLs in each page's `<head>`.
+`og:url`, `og:image` and `twitter:image` are absolute URLs based on `https://shanjeev-s.github.io/shanjeev_s/`. If the address changes (new repo name or a custom domain), find and replace that base in every page's `<head>`.
 
 Test locally: `npx serve .` or `python3 -m http.server`.

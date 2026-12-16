@@ -7,17 +7,17 @@
   <meta name="description" content="Selected work by Shanjeev S. — enterprise IoT product design, a device installation mobile app, the Friction design system, Matrix and more.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
   <meta property="og:title" content="Work — Shanjeev S., Product Designer">
   <meta property="og:description" content="Selected work by Shanjeev S. — enterprise IoT product design, a device installation mobile app, the Friction design system, Matrix and more.">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <meta property="og:url" content="work.html">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/work.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Work — Shanjeev S., Product Designer">
   <meta name="twitter:description" content="Selected work by Shanjeev S. — enterprise IoT product design, a device installation mobile app, the Friction design system, Matrix and more.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <script>
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -42,10 +42,10 @@
       <a class="brand" href="index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html">Home<sup>01</sup></a></li>
-          <li><a href="work.html" aria-current="page">Work<sup>02</sup></a></li>
-          <li><a href="about.html">About<sup>03</sup></a></li>
-          <li><a href="contact.html">Contact<sup>04</sup></a></li>
+          <li><a href="index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="work.html" aria-current="page">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -93,9 +93,6 @@
           <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
           <button class="filter-btn" type="button" data-filter="professional" aria-pressed="false">Professional</button>
           <button class="filter-btn" type="button" data-filter="personal" aria-pressed="false">Personal</button>
-          <button class="filter-btn" type="button" data-filter="enterprise" aria-pressed="false">Enterprise</button>
-          <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
-          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Design systems</button>
         </div>
         <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
         <ol class="index-list" role="list">
@@ -140,78 +137,14 @@
           <div class="section-head__label"><span class="index-num">§ 02</span><span class="mono">Other contributions</span></div>
           <h2 class="h2 section-head__title reveal" id="beyond-title">Beyond the featured <em>projects.</em></h2>
         </div>
-        <div class="gallery">
-          
-          
-          
-          <article class="tile tile--lav reveal">
-            <div class="tile__head"><span class="mono">Dev Tools</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">Migration tool</h3>
-              <p>Interface design for a migration tool within the internal Dev Tools.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-          
-          <article class="tile tile--warm reveal">
-            <div class="tile__head"><span class="mono">AssetiQ</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">What’s New</h3>
-              <p>A What’s New experience for surfacing product updates inside AssetiQ.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-          
-          <article class="tile  reveal">
-            <div class="tile__head"><span class="mono">AssetiQ</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">AI chatbox</h3>
-              <p>Interface design for an AI chatbox within the AssetiQ platform.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-          
-          <article class="tile  reveal">
-            <div class="tile__head"><span class="mono">AssetiQ</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" x2="22" y1="8" y2="13"/><line x1="22" x2="17" y1="8" y2="13"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">Delete user</h3>
-              <p>Frontend for the delete-user flow — a destructive action that needs clarity and confirmation.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-          
-          <article class="tile  reveal">
-            <div class="tile__head"><span class="mono">AssetiQ</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">Mobile application</h3>
-              <p>Contributions to the AssetiQ mobile application, alongside the dedicated device installation app.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-          
-          <article class="tile tile--ink reveal">
-            <div class="tile__head"><span class="mono">Customer-facing</span><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span></div>
-            <div>
-              <h3 class="tile__title">Presentations</h3>
-              <p>Customer presentations and product discussions — listed below.</p>
-            </div>
-            <span class="tile__art" aria-hidden="true"></span>
-          </article>
-        </div>
-
-        <div class="mt-8">
-          <div class="flex-between" style="margin-bottom:1.5rem">
-            <h3 class="h3 reveal">Customer presentations &amp; product discussions</h3>
-            <span class="mono">Context, not endorsements</span>
-          </div>
-          <ul class="presentations" role="list">
-            <li class="reveal"><span class="mono">Presentation · discussion</span><strong>Eone</strong></li>
-            <li class="reveal" style="--d:.05s"><span class="mono">Presentation · discussion</span><strong>Sunbelt</strong></li>
-            <li class="reveal" style="--d:.1s"><span class="mono">Presentation · discussion</span><strong>Hernco</strong></li>
-            <li class="reveal" style="--d:.15s"><span class="mono">Presentation · discussion</span><strong>WEFTEC</strong></li>
+        <ul class="contrib" role="list">
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg></span><h3>Migration tool <span class="mono">Dev Tools</span></h3><p>Interface design for a migration tool within the internal Dev Tools.</p></li>
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span><h3>What’s New <span class="mono">AssetiQ</span></h3><p>A What’s New experience for surfacing product updates inside AssetiQ.</p></li>
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><h3>AI chatbox <span class="mono">AssetiQ</span></h3><p>Interface design for an AI chatbox within the AssetiQ platform.</p></li>
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" x2="22" y1="8" y2="13"/><line x1="22" x2="17" y1="8" y2="13"/></svg></span><h3>Delete user <span class="mono">AssetiQ</span></h3><p>Frontend for the delete-user flow — a destructive action that needs clarity and confirmation.</p></li>
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span><h3>Mobile application <span class="mono">AssetiQ</span></h3><p>Contributions to the AssetiQ mobile application, alongside the dedicated device installation app.</p></li>
+            <li class="reveal"><span class="tile__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span><h3>Presentations <span class="mono">Customer-facing</span></h3><p>Customer presentations and product discussions I took part in — context for how the product is explained, not endorsements.</p></li>
           </ul>
-          <p class="muted mt-2" style="font-size:.875rem;max-width:70ch">Customer-related presentations and product discussions I was involved in. These are listed for context — they are not customer endorsements or product deployments.</p>
-        </div>
       </div>
     </section>
 

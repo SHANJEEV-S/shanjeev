@@ -12,7 +12,7 @@ The site is plain HTML, CSS and JS. GitHub Pages serves it as it is. There is no
 | Repo name | Site address | 404 page |
 |---|---|---|
 | `USERNAME.github.io` **(recommended)** | `https://USERNAME.github.io/` | Works as it is |
-| Any other name, e.g. `portfolio` | `https://USERNAME.github.io/portfolio/` | In `404.html`, change `<base href="/">` to `<base href="/portfolio/">` |
+| Any other name, e.g. `portfolio` | `https://USERNAME.github.io/portfolio/` | In `404.html`, set `REPO` in the base script to the repo name (currently `shanjeev_s`) |
 | Custom domain (either repo type) | `https://yourdomain.com/` | Works as it is |
 
 On the free GitHub plan the repo must be **public** for Pages to work.
@@ -47,7 +47,7 @@ After a minute or two the address appears at the top of that page. Later pushes 
 
 ## 5. After it's live
 
-- **Social previews:** in each page's `<head>`, make `og:image`, `twitter:image` and `og:url` full URLs, e.g. `https://USERNAME.github.io/assets/images/og-image.png`.
+- **Social previews:** `og:image`, `twitter:image` and `og:url` are already full URLs based on `https://shanjeev-s.github.io/shanjeev_s/`. If the address changes, replace that base in each page's `<head>`.
 - **robots.txt:** add `Sitemap: https://YOUR-ADDRESS/sitemap.xml` once a sitemap exists, or delete the commented line.
 - **Check:** every page, the four case studies, light and dark theme, a made-up URL (to see the 404 page), and a phone-width window.
 

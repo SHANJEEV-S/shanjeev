@@ -7,17 +7,17 @@
   <meta name="description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
   <meta property="og:title" content="Contact — Shanjeev S., Product Designer">
   <meta property="og:description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <meta property="og:url" content="contact.html">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/contact.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact — Shanjeev S., Product Designer">
   <meta name="twitter:description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <script>
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -42,10 +42,10 @@
       <a class="brand" href="index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html">Home<sup>01</sup></a></li>
-          <li><a href="work.html">Work<sup>02</sup></a></li>
-          <li><a href="about.html">About<sup>03</sup></a></li>
-          <li><a href="contact.html" aria-current="page">Contact<sup>04</sup></a></li>
+          <li><a href="index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="work.html">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="contact.html" aria-current="page">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -115,7 +115,7 @@
             </span>
             <span class="contact-row__actions"><span class="icon-btn" aria-hidden="true" data-show-if="github"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></span>
           </li>
-          <li class="contact-row reveal">
+          <li class="contact-row reveal" data-show-if="resume" hidden>
             <span class="mono">Resume</span>
             <span class="contact-row__value">
               <a data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><span data-pending-text="Resume coming soon">Download resume (PDF)</span></a>
@@ -125,7 +125,7 @@
           <li class="contact-row reveal">
             <span class="mono">Location</span>
             <span class="contact-row__value">India</span>
-            <span class="contact-row__actions"><span class="icon-btn" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span></span>
+            <span class="contact-row__actions"><span class="contact-row__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span></span>
           </li>
         </ul>
       </div>
@@ -133,8 +133,7 @@
 
     <section class="section" aria-label="Sign-off">
       <div class="container">
-        <div class="flex-between" style="align-items:flex-end">
-          <p class="contact-hero__mark" aria-hidden="true">S.</p>
+        <div class="flex-between" style="align-items:flex-end;justify-content:flex-end">
           <div class="stack" style="max-width:34ch">
             <span class="mono">Prefer to look around first?</span>
             <p class="muted">Start with the flagship case study — a field installation app for enterprise IoT devices, currently in development.</p>

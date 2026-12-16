@@ -2,26 +2,35 @@
 <html lang="en" data-root="">
 <head>
   <meta charset="utf-8">
-  <!-- GitHub Pages serves this page at any missing URL, so every path below resolves from this base.
-       If the site lives at username.github.io/REPO-NAME/ instead of a domain root, change it to "/REPO-NAME/". -->
-  <base href="/">
+  <!-- GitHub Pages serves this page at any missing URL, at any depth, so every path below
+       resolves from a <base>. On the project-site address (shanjeev-s.github.io/shanjeev_s/)
+       the site root is /shanjeev_s/; on a user site or a custom domain it is /.
+       If the repo is renamed, update REPO below. -->
+  <script>
+    (function () {
+      var REPO = "shanjeev_s";
+      var first = location.pathname.split("/")[1];
+      var root = /\.github\.io$/.test(location.hostname) && first === REPO ? "/" + REPO + "/" : "/";
+      document.write('<base href="' + root + '">');
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found — Shanjeev S., Product Designer</title>
   <meta name="robots" content="noindex">
-  <meta name="description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
+  <meta name="description" content="This page doesn’t exist. Go back to the portfolio of Shanjeev S., Product Designer.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
-  <meta property="og:title" content="Contact — Shanjeev S., Product Designer">
-  <meta property="og:description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <meta property="og:url" content="contact.html">
+  <meta property="og:title" content="Page not found — Shanjeev S., Product Designer">
+  <meta property="og:description" content="This page doesn’t exist. Go back to the portfolio of Shanjeev S., Product Designer.">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/404.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact — Shanjeev S., Product Designer">
-  <meta name="twitter:description" content="Get in touch with Shanjeev S., Product Designer — enterprise UX, IoT products and design systems.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:title" content="Page not found — Shanjeev S., Product Designer">
+  <meta name="twitter:description" content="This page doesn’t exist. Go back to the portfolio of Shanjeev S., Product Designer.">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <script>
@@ -35,7 +44,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -46,10 +55,10 @@
       <a class="brand" href="index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html">Home<sup>01</sup></a></li>
-          <li><a href="work.html">Work<sup>02</sup></a></li>
-          <li><a href="about.html">About<sup>03</sup></a></li>
-          <li><a href="contact.html">Contact<sup>04</sup></a></li>
+          <li><a href="index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="work.html">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">

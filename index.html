@@ -7,17 +7,17 @@
   <meta name="description" content="Shanjeev S. is a Product Designer working across enterprise UX, IoT platforms and design systems — turning complex workflows into intuitive, scalable digital experiences.">
   <meta name="author" content="Shanjeev S.">
   <meta name="theme-color" content="#F6F4EF">
-  <!-- Open Graph / social. Once the site has a domain, make og:image and og:url absolute URLs. -->
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shanjeev S. — Product Designer">
   <meta property="og:title" content="Shanjeev S. — Product Designer">
   <meta property="og:description" content="Shanjeev S. is a Product Designer working across enterprise UX, IoT platforms and design systems — turning complex workflows into intuitive, scalable digital experiences.">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <meta property="og:url" content="index.html">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev_s/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shanjeev S. — Product Designer">
   <meta name="twitter:description" content="Shanjeev S. is a Product Designer working across enterprise UX, IoT platforms and design systems — turning complex workflows into intuitive, scalable digital experiences.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev_s/assets/images/og-image.png">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <script>
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -42,10 +42,10 @@
       <a class="brand" href="index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span>SHANJEEV S.</a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html" aria-current="page">Home<sup>01</sup></a></li>
-          <li><a href="work.html">Work<sup>02</sup></a></li>
-          <li><a href="about.html">About<sup>03</sup></a></li>
-          <li><a href="contact.html">Contact<sup>04</sup></a></li>
+          <li><a href="index.html" aria-current="page">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="work.html">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -81,7 +81,7 @@
 
       <div class="hero__grid">
         <h1 class="display hero__title" id="hero-title" data-reveal>
-          <span class="split-line"><span>Making <span class="word word--complex">complex<svg class="word__mark" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2,12 C18,2 30,19 46,10 S66,1 80,13 S104,19 116,7 S142,1 154,13 S182,18 198,7"/></svg></span></span></span>
+          <span class="split-line"><span>Making complex</span></span>
           <span class="split-line" style="--d:.08s"><span class="indent">products feel</span></span>
           <span class="split-line" style="--d:.16s"><span><em class="word word--simple">simple.<svg class="word__mark" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2,10 L198,10"/></svg></em></span></span>
         </h1>
@@ -101,7 +101,7 @@
         </figure>
 
         <div class="hero__body reveal" style="--d:.35s">
-          <p class="lede">I design meaningful digital experiences across enterprise platforms, IoT ecosystems and design systems — bringing clarity to complexity.</p>
+          <p class="lede">I design monitoring platforms, field apps and design systems for enterprise IoT — currently on the AssetiQ platform at Hash8.io.</p>
           <div class="hero__actions">
             <a class="btn" href="#work">View selected work <svg class="icon icon--right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
             <a class="btn btn--ghost" href="about.html">About me <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
@@ -251,23 +251,14 @@
           <div class="section-head__label"><span class="index-num">§ 03</span><span class="mono">Experience</span></div>
           <h2 class="h2 section-head__title reveal" id="exp-title">From IoT engineering into <em>product design.</em></h2>
         </div>
-        <ol class="timeline" role="list">
-          <li class="timeline__item reveal">
-            <span class="timeline__date">14 Aug 2023</span>
-            <h3 class="timeline__role">Joined Hash8.io as IoT Engineer Trainee</h3>
-            <p class="timeline__note">Around six and a half months of stipended internship training, learning the platform from the device up.</p>
-          </li>
-          <li class="timeline__item reveal">
-            <span class="timeline__date">Apr 2024</span>
-            <h3 class="timeline__role">Promoted to Associate IoT Engineer</h3>
-            <p class="timeline__note">Hash8.io</p>
-          </li>
-          <li class="timeline__item reveal">
-            <span class="timeline__date">2023 — Present</span>
-            <h3 class="timeline__role">Enterprise IoT product design, application workflows, design systems &amp; AI-assisted development</h3>
-            <p class="timeline__note">Screen design, workflow design and documentation across the AssetiQ platform — and building working applications with Claude Code.</p>
-          </li>
-        </ol>
+        <div class="statement">
+          <div class="statement__text reveal">
+            <p>I joined <strong>Hash8.io</strong> in August 2023 as an IoT Engineer Trainee and was promoted to Associate IoT Engineer in April 2024. Alongside the engineering, my work has grown into product design across the AssetiQ platform — screens, workflows, documentation and design systems — and building working apps with Claude Code.</p>
+          </div>
+          <div class="statement__aside reveal" style="--d:.15s">
+            <a class="link-arrow" href="about.html#career">Full career timeline <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -278,25 +269,28 @@
           <div class="section-head__label"><span class="index-num">§ 04</span><span class="mono">Expertise</span></div>
           <h2 class="h2 section-head__title reveal" id="expertise-title">What I bring to a <em>product team.</em></h2>
         </div>
-        <div class="expertise">
-          <div class="expertise__group reveal">
-            <div class="expertise__label"><span class="index-num">A</span><span class="mono">Design</span></div>
-            <ul class="expertise__list" role="list">
-              <li><sup>01</sup>Product Design</li><li><sup>02</sup>UI/UX Design</li><li><sup>03</sup>Enterprise Application Design</li><li><sup>04</sup>Interaction Design</li><li><sup>05</sup>Prototyping</li>
-            </ul>
-          </div>
-          <div class="expertise__group reveal">
-            <div class="expertise__label"><span class="index-num">B</span><span class="mono">Structure &amp; systems</span></div>
-            <ul class="expertise__list" role="list">
-              <li><sup>06</sup>Information Architecture</li><li><sup>07</sup>Design Systems</li><li><sup>08</sup>Responsive Design</li>
-            </ul>
-          </div>
-          <div class="expertise__group reveal">
-            <div class="expertise__label"><span class="index-num">C</span><span class="mono">Build</span></div>
-            <ul class="expertise__list" role="list">
-              <li><sup>09</sup>HTML &amp; CSS</li><li><sup>10</sup>TypeScript &amp; JavaScript</li><li><sup>11</sup>AI-Assisted Development</li>
-            </ul>
-          </div>
+        <div class="capabilities">
+          <article class="capability reveal" style="--d:0.00s">
+            <span class="index-num">A</span>
+            <h3>Enterprise &amp; IoT product design</h3>
+            <p>Dashboards, digital twins, commands and maps for asset monitoring — patterns solved once and adapted across applications.</p>
+            <ul role="list"><li class="tag">Product design</li><li class="tag">UI/UX</li><li class="tag">Information architecture</li></ul>
+            <div class="capability__proof"><span class="mono">See it in</span><a class="link-arrow" href="projects/assetiq-ecosystem.html">AssetiQ Ecosystem <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+          </article>
+          <article class="capability reveal" style="--d:0.06s">
+            <span class="index-num">B</span>
+            <h3>Field workflows on mobile</h3>
+            <p>Long, technical procedures turned into guided steps with clear states, validation and recovery when something goes wrong.</p>
+            <ul role="list"><li class="tag">Interaction design</li><li class="tag">Prototyping</li><li class="tag">iOS &amp; Android</li></ul>
+            <div class="capability__proof"><span class="mono">See it in</span><a class="link-arrow" href="projects/assetiq-installation.html">AssetiQ 3.0 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+          </article>
+          <article class="capability reveal" style="--d:0.12s">
+            <span class="index-num">C</span>
+            <h3>Design systems, built</h3>
+            <p>Tokens, themes and documented components — then a real product built only from them, with AI-assisted development.</p>
+            <ul role="list"><li class="tag">Design systems</li><li class="tag">HTML &amp; CSS</li><li class="tag">Claude Code</li></ul>
+            <div class="capability__proof"><span class="mono">See it in</span><a class="link-arrow" href="projects/friction-design-system.html">Friction <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a class="link-arrow" href="projects/matrix.html">Matrix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+          </article>
         </div>
       </div>
     </section>
