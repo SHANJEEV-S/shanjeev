@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AssetiQ 3.0 Device Installation — Shanjeev S., UX/UI Designer</title>
+  <meta name="description" content="Case study: AssetiQ 3.0 Device Installation — a common iOS and Android app for installing IoT device models, designed and built with Claude Code. In development.">
+  <meta name="author" content="Shanjeev S.">
+  <meta name="theme-color" content="#F6F4EF">
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shanjeev S. — UX/UI Designer">
+  <meta property="og:title" content="AssetiQ 3.0 Device Installation — Shanjeev S., UX/UI Designer">
+  <meta property="og:description" content="Case study: AssetiQ 3.0 Device Installation — a common iOS and Android app for installing IoT device models, designed and built with Claude Code. In development.">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev/assets/images/og-assetiq-installation.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cover of the AssetiQ 3.0 case study: three phone screens from the device installation app.">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev/projects/assetiq-installation.html">
+  <link rel="canonical" href="https://shanjeev-s.github.io/shanjeev/projects/assetiq-installation.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AssetiQ 3.0 Device Installation — Shanjeev S., UX/UI Designer">
+  <meta name="twitter:description" content="Case study: AssetiQ 3.0 Device Installation — a common iOS and Android app for installing IoT device models, designed and built with Claude Code. In development.">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev/assets/images/og-assetiq-installation.jpg">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span><span>SHANJEEV S<span class="brand__dot">.</span></span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="../work.html" aria-current="page">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="../about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="../contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle colour theme"><svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Site menu">
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu__links">
+        <li><a href="../index.html"><span>01</span>Home</a></li>
+        <li><a href="../work.html" aria-current="page"><span>02</span>Work</a></li>
+        <li><a href="../about.html"><span>03</span>About</a></li>
+        <li><a href="../contact.html"><span>04</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span class="mono">UX/UI Designer · Tamil Nadu, India</span>
+      <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="cs-hero container" aria-labelledby="cs-title">
+      <div class="cs-hero__top">
+        <ol class="breadcrumb mono">
+          <li><a href="../work.html">Work</a></li>
+          <li aria-current="page">AssetiQ 3.0</li>
+        </ol>
+        <span class="mono">Case study 01 / 04</span>
+      </div>
+      <div class="cs-hero__grid">
+        <span class="cs-hero__num">(01)</span>
+        <h1 class="h1 cs-hero__title" id="cs-title" data-reveal>AssetiQ 3.0 — <em>Device Installation</em></h1>
+        <p class="lede cs-hero__lede reveal" style="--d:.1s">A common mobile application for installing different IoT device models in the field — guiding each step from job assignment to a verified, submitted installation.</p>
+        <div class="cs-hero__status reveal" style="--d:.15s"><span class="status"><span class="status__dot" style="background:var(--accent);box-shadow:0 0 0 4px var(--accent-tint)"></span>Current project · In development</span></div>
+      </div>
+      <dl class="cs-meta reveal" style="--d:.2s">
+        <div><dt class="mono">Role</dt><dd>UX/UI design · Mobile workflows · AI-assisted development</dd></div>
+        <div><dt class="mono">Platform</dt><dd>iOS &amp; Android</dd></div>
+        <div><dt class="mono">First device model</dt><dd>Orbcomm ST9100</dd></div>
+        <div><dt class="mono">Tools</dt><dd>Figma, Claude Code</dd></div>
+      </dl>
+      <figure class="cs-cover reveal-mask">
+        <img src="../assets/images/assetiq-installation/cover.webp" alt="Three screens from the AssetiQ Install prototype: the technician home screen, Verify readings with a live countdown, and Configure channels with one channel flagged to fix." width="1600" height="1200" fetchpriority="high">
+      </figure>
+    </section>
+
+    <div class="container cs-layout">
+      <nav class="cs-toc" aria-label="Case study sections">
+        <span class="mono">Contents</span>
+        <ol>
+            <li><a href="#overview"><span>01</span>Overview</a></li>
+            <li><a href="#problem"><span>02</span>Problem context</a></li>
+            <li><a href="#goals"><span>03</span>Goals</a></li>
+            <li><a href="#role"><span>04</span>My role</a></li>
+            <li><a href="#workflow"><span>05</span>User workflow</a></li>
+            <li><a href="#ia"><span>06</span>Information architecture</a></li>
+            <li><a href="#exploration"><span>07</span>Design exploration</a></li>
+            <li><a href="#screens"><span>08</span>Key screens</a></li>
+            <li><a href="#interactions"><span>09</span>Interaction decisions</a></li>
+            <li><a href="#technical"><span>10</span>Technical implementation</a></li>
+            <li><a href="#progress"><span>11</span>Current progress</a></li>
+            <li><a href="#learnings"><span>12</span>Learnings</a></li>
+        </ol>
+      </nav>
+      <div class="cs-content">
+          <div class="cs-glance reveal">
+            <div class="cs-glance__title"><span class="mono">At a glance</span><span class="mono">AssetiQ 3.0</span></div>
+            <dl aria-label="At a glance">
+              <div><dt class="mono">Challenge</dt><dd>Guide a technician through a long, model-dependent installation — from job to a verified, submitted device — on an unreliable connection.</dd></div>
+              <div><dt class="mono">My role</dt><dd>Product and UX design: workflow, information architecture, iOS/Android screens and informal usability checks on prototypes — and building the app with Claude Code.</dd></div>
+              <div><dt class="mono">What’s inside</dt><dd>An eight-step guided flow, verification over satellite, rejection and recovery states, and 12 key prototype screens.</dd></div>
+              <div><dt class="mono">Status</dt><dd>In development, not launched. First device model: Orbcomm ST9100. Screens use sample data.</dd></div>
+            </dl>
+          </div>
+                    <section class="cs-section" id="overview" aria-labelledby="overview-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">01 — Overview</span>
+              <h2 class="h2" id="overview-h">Project overview</h2>
+            </header>
+            
+            <div class="prose">
+              <p><strong>AssetiQ</strong> is an enterprise IoT platform. The <strong>Device Installation</strong> application is being built as a <em>common</em> mobile app for installing different IoT device models — one product that can grow to support many devices, rather than a separate tool for each.</p>
+              <p>It targets <strong>iOS and Android</strong>. The first supported device model is the <strong>Orbcomm ST9100</strong>. I’m designing the experience and building the application with <strong>Claude Code</strong> through AI-assisted development.</p>
+            </div>
+            <div class="callout mt-4">
+              <span class="mono">Current project — in development</span>
+              <span>This is the project I’m working on now. It hasn’t launched. The screens shown come from a work-in-progress prototype with sample data, and the design will keep evolving before release.</span>
+            </div>
+          </section>
+
+          <section class="cs-section" id="problem" aria-labelledby="problem-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">02 — Problem context</span>
+              <h2 class="h2" id="problem-h">An installation is a chain of dependent steps.</h2>
+            </header>
+            
+            <div class="prose">
+              <p>Installing an IoT device brings physical work and platform operations into one sequence. The right device has to be identified, checked and matched to an asset. The site has to be ready, the hardware mounted and photographed, and each sensor channel configured. Then the device has to report real readings — over satellite, which can take minutes — before the installation can be signed off and reviewed by the office.</p>
+              <p>Each step depends on the one before it, and each device model can bring its own specifics. Field work also can’t assume a reliable connection, and a job that gets rejected needs a clear path back to completion.</p>
+              <p>The design question became: <strong>how can one app guide someone through a long, technical, model-dependent process — and make every critical check visible — without feeling like paperwork?</strong></p>
+            </div>
+          </section>
+
+          <section class="cs-section" id="goals" aria-labelledby="goals-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">03 — Goals</span>
+              <h2 class="h2" id="goals-h">What the app needs to do well.</h2>
+            </header>
+            
+            <ul class="goals" role="list">
+              <li><div><strong>One app, many device models</strong><span>A common structure where model-specific steps plug in, starting with the ST9100.</span></div></li>
+              <li><div><strong>Guide, step by step</strong><span>Turn a long technical procedure into a clear, ordered flow.</span></div></li>
+              <li><div><strong>Make verification explicit</strong><span>Device checks, photos, channel setup and live readings confirmed — not assumed — before sign-off.</span></div></li>
+              <li><div><strong>Work offline</strong><span>Progress shouldn’t depend on signal; sync when the connection returns.</span></div></li>
+              <li><div><strong>Close the loop</strong><span>Rejected jobs come back with a clear follow-up path.</span></div></li>
+              <li><div><strong>One design, two platforms</strong><span>A consistent experience across iOS and Android.</span></div></li>
+            </ul>
+          </section>
+
+          <section class="cs-section" id="role" aria-labelledby="role-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">04 — My role</span>
+              <h2 class="h2" id="role-h">Designing it, and building it.</h2>
+            </header>
+            <div class="role-grid">
+              <div class="role-card">
+                <span class="mono">What I’m responsible for</span>
+                <ul>
+                  <li>Product and UX design for the installation workflow</li>
+                  <li>Information architecture and user flows</li>
+                  <li>Screen design for iOS and Android</li>
+                  <li>Informal usability checks on prototypes, refining the flow from what they showed</li>
+                  <li>Application development with Claude Code (AI-assisted)</li>
+                </ul>
+              </div>
+              <div class="role-card role-card--soft">
+                <span class="mono">Context I work within</span>
+                <ul>
+                  <li>The wider AssetiQ platform and its existing conventions</li>
+                  <li>Device and platform behaviour defined with the Hash8.io team</li>
+                  <li>Product direction shaped together with the team</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="cs-section" id="workflow" aria-labelledby="workflow-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">05 — User workflow</span>
+              <h2 class="h2" id="workflow-h">From assignment to submission.</h2>
+            </header>
+            
+            <p class="muted" style="max-width:60ch;margin-bottom:2rem">The core workflow, as the current prototype models it: eight guided steps between picking up a job and submitting it.</p>
+            <ol class="flow" role="list">
+              <li class="is-phase" data-phase="Before"><strong>Job assignment</strong><span>See assigned work, pick up a job, or resume one in progress.</span></li>
+              <li><strong>Scan device</strong><span>Scan the QR label, or type the IMEI as a fallback.</span></li>
+              <li><strong>Check device</strong><span>Stock, firmware, configuration and template checked automatically.</span></li>
+              <li><strong>Confirm asset</strong><span>Check the asset the system created, then confirm or change it.</span></li>
+              <li><strong>Site ready</strong><span>A short site checklist before any hardware goes up.</span></li>
+              <li><strong>Install hardware</strong><span>Antenna and transceiver checklists, plus required photos.</span></li>
+              <li><strong>Configure channels</strong><span>Set up each sensor channel, validated as you go.</span></li>
+              <li><strong>Verify readings</strong><span>Request readings over satellite and wait for the device to report.</span></li>
+              <li><strong>Sign off &amp; submit</strong><span>Review the install record, attest, and send it to the office.</span></li>
+              <li class="is-phase" data-phase="After"><strong>Office review</strong><span>The office approves the job, or sends it back with a reason.</span></li>
+              <li class="is-phase" data-phase="After"><strong>Rejected-job follow-up</strong><span>Fix the specific issue and resubmit.</span></li>
+            </ol>
+          </section>
+
+          <section class="cs-section" id="ia" aria-labelledby="ia-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">06 — Information architecture</span>
+              <h2 class="h2" id="ia-h">A job list, a guided flow, and support around it.</h2>
+            </header>
+            
+            <div class="ia reveal">
+              <span class="ia__root">AssetiQ Install app</span>
+              <div class="ia__col"><h3>Tabs</h3><ul><li>Home — attention, in progress, today</li><li>Jobs — status filters, search</li><li>Devices</li><li>Settings — profile, sync, security</li></ul></div>
+              <div class="ia__col"><h3>Installation flow</h3><ul><li>1 · Scan device</li><li>2 · Check device</li><li>3 · Confirm asset</li><li>4 · Site ready</li><li>5 · Install hardware</li><li>6 · Configure channels</li><li>7 · Verify readings</li><li>8 · Sign off &amp; submit</li></ul></div>
+              <div class="ia__col"><h3>Around the flow</h3><ul><li>Job detail — in progress, completed, rejected</li><li>Device detail &amp; latest readings</li><li>Alerts inbox</li><li>Notification preferences</li></ul></div>
+            </div>
+            <p class="muted mt-3" style="font-size:.9rem">Based on the current prototype; the structure may still change. Model-specific content lives inside the shared eight-step flow, so new device models extend the app rather than fork it.</p>
+          </section>
+
+          <section class="cs-section" id="exploration" aria-labelledby="exploration-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">07 — Design exploration</span>
+              <h2 class="h2" id="exploration-h">Structuring a long technical process.</h2>
+            </header>
+            <div class="prose">
+              <p>The main structural question was how to present a long, dependent procedure on a small screen. Three directions were worth weighing:</p>
+              <ul>
+                <li><strong>One long form</strong> — simple to build, but it hides progress and makes dependencies easy to miss.</li>
+                <li><strong>A checklist hub</strong> — flexible, but it suggests the steps can be done in any order, when many can’t.</li>
+                <li><strong>A stepped flow</strong> — one focused task per screen, a persistent progress indicator, and a review checklist at the end.</li>
+              </ul>
+              <p>The stepped flow fits the nature of the work best: it mirrors the real order of an installation, keeps each screen focused, and leaves room for model-specific steps inside a consistent frame. The review screen keeps the checklist idea — but at the point where it matters most, just before submission.</p>
+            </div>
+          </section>
+
+          <section class="cs-section" id="screens" aria-labelledby="screens-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">08 — Key screens</span>
+              <h2 class="h2" id="screens-h">Key screens.</h2>
+            </header>
+            
+            <p class="muted" style="max-width:60ch">From picking up a job to a verified, submitted installation — screens from the current prototype.</p>
+            <div class="screens-stage">
+              <span class="badge-concept">Work-in-progress prototype · sample data</span>
+              <div class="screens screens--phone">
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/01-home.webp" alt="AssetiQ Install prototype screen: the technician home screen." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Home</span><span>Problems first: rejected and unverified jobs, then work in progress with “Step 5 of 8” and Resume.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/02-jobs.webp" alt="AssetiQ Install prototype screen: the job list with status filters." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Jobs</span><span>Every job status, colour-coded, with search by job, asset or IMEI.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/03-scan-device.webp" alt="AssetiQ Install prototype screen: step 1, scanning the device QR code." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Scan device</span><span>Step 1: scan the QR label, with tips and a typed-IMEI fallback.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/04-install-hardware.webp" alt="AssetiQ Install prototype screen: step 5, hardware checklists and required photos." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Install hardware</span><span>Step 5: checklists and required photos gate Continue.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/05-configure-channels.webp" alt="AssetiQ Install prototype screen: step 6, sensor channels with one flagged to fix." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Configure channels</span><span>Step 6: inline validation; Continue waits until channel 2 is fixed.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/06-verify-readings.webp" alt="AssetiQ Install prototype screen: step 7, a countdown while readings arrive." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Verify readings</span><span>Step 7: readings arrive over satellite within a 15-minute window.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/07-sign-off.webp" alt="AssetiQ Install prototype screen: step 8, sign-off and submit." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Sign off</span><span>Step 8: verified readings, the install record with edit links, and an attestation.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/08-submitted.webp" alt="AssetiQ Install prototype screen: the installation submitted confirmation." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Submitted</span><span>Clear next steps: device live, readings verified, office review pending.</span></figcaption>
+                </figure>
+              </div>
+            </div>
+            <h3 class="h3 mt-4">States and recovery</h3>
+            <div class="screens-stage">
+              <div class="screens screens--phone">
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/09-job-rejected.webp" alt="AssetiQ Install prototype screen: a job sent back by the office." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Job sent back</span><span>A specific reason and a single fix: retake the blurred photo, then resubmit.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/10-enter-imei.webp" alt="AssetiQ Install prototype screen: manual IMEI entry." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Enter IMEI</span><span>The manual fallback, with format validation as you type.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/11-site-ready.webp" alt="AssetiQ Install prototype screen: the site-ready checklist." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Site ready</span><span>A gated checklist, with Pause job as the way out if the site isn’t ready.</span></figcaption>
+                </figure>
+                <figure class="reveal">
+                  <img src="../assets/images/assetiq-installation/12-alerts.webp" alt="AssetiQ Install prototype screen: the alerts inbox." width="786" height="1704" loading="lazy" decoding="async">
+                  <figcaption><span class="h4" style="font-size:1rem">Alerts</span><span>What needs action comes first, including a retry for failed uploads.</span></figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="muted mt-2" style="font-size:.85rem">Screens from the AssetiQ Install prototype, which is still in progress. Names, IMEIs, sites and readings are sample data.</p>
+          </section>
+
+          <section class="cs-section" id="interactions" aria-labelledby="interactions-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">09 — Interaction decisions</span>
+              <h2 class="h2" id="interactions-h">Decisions that shape the experience.</h2>
+            </header>
+            
+            <ol class="decisions" role="list">
+              <li class="decision"><h3>Scan first, type as a fallback</h3><p>Scanning avoids typing a 15-digit IMEI on site. Typing is always one tap away, with format validation as you go.</p></li>
+              <li class="decision"><h3>Progress is earned, not assumed</h3><p>Continue stays disabled until the checklist and required photos are done, and the hint says exactly what’s left.</p></li>
+              <li class="decision"><h3>Catch mistakes where they happen</h3><p>Channel setup validates inline. An incomplete channel is flagged “To fix” and blocks the next step, instead of failing later.</p></li>
+              <li class="decision"><h3>Done means the device reported</h3><p>Verification waits for real readings over satellite, with a visible countdown, instead of trusting a button press.</p></li>
+              <li class="decision"><h3>Confirm what can’t be undone</h3><p>Sign-off needs an explicit attestation, and submission asks once more, because the job can’t be edited afterwards.</p></li>
+              <li class="decision"><h3>Rejections are specific and fixable</h3><p>A job sent back shows the office’s reason and the single item to fix, and takes the technician straight to that step.</p></li>
+            </ol>
+          </section>
+
+          <section class="cs-section" id="technical" aria-labelledby="technical-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">10 — Technical implementation</span>
+              <h2 class="h2" id="technical-h">Designed and built with AI-assisted development.</h2>
+            </header>
+            <div class="prose">
+              <p>I’m building the application with <strong>Claude Code</strong>, contributing to its frontend, backend and database implementation. Working this way lets me move between design and implementation quickly: a flow designed in Figma becomes a working screen, and the working screen exposes edge cases — empty states, slow responses, interrupted connections — that static designs tend to hide.</p>
+              <p>Because the app must support more device models over time, the implementation follows the same idea as the design: a shared installation frame, with model-specific steps and content added inside it.</p>
+            </div>
+            <div class="callout callout--warm mt-4">
+              <span class="mono">A note on scope</span>
+              <span>My primary role is UX/UI design. AI-assisted development is how I bring the designs to life — not a claim to be a specialist mobile or backend engineer.</span>
+            </div>
+          </section>
+
+          <section class="cs-section" id="progress" aria-labelledby="progress-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">11 — Current progress</span>
+              <h2 class="h2" id="progress-h">Where the project stands.</h2>
+            </header>
+            <ul class="progress-list" role="list">
+              <li><span class="state state--active">In progress</span><span>Application development with Claude Code</span></li>
+              <li><span class="state state--active">In progress</span><span>Clickable prototype of the full ST9100 install flow</span></li>
+              <li><span class="state state--active">First model</span><span>Orbcomm ST9100 support</span></li>
+              <li><span class="state">Planned</span><span>Additional device models within the same app</span></li>
+            </ul>
+          </section>
+
+          <section class="cs-section" id="learnings" aria-labelledby="learnings-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">12 — Learnings</span>
+              <h2 class="h2" id="learnings-h">What the project is teaching me.</h2>
+            </header>
+            
+            <ul class="learnings" role="list">
+              <li><strong>Design the states, not just the screens.</strong><span>Rejected jobs, failed uploads and half-finished checklists are where the real design work is.</span></li>
+              <li><strong>A common app needs a common grammar.</strong><span>Supporting many device models is mostly a structural problem, solved before any visual one.</span></li>
+              <li><strong>Building changes the design.</strong><span>Implementing with Claude Code surfaces edge cases early, while they’re still cheap to fix.</span></li>
+              <li><strong>Verification builds confidence.</strong><span>Explicit checks turn “I think it worked” into “I know it worked”.</span></li>
+            </ul>
+          </section>
+      </div>
+    </div>
+
+    <div class="container">
+      <nav class="cs-pager" aria-label="More case studies">
+        <a href="matrix.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Previous · Matrix</a>
+        <a href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>All work</a>
+      </nav>
+      <a class="next-project" href="assetiq-ecosystem.html">
+        <span class="next-project__label"><span class="mono">Next case study</span><span class="mono">(02)</span></span>
+        <span class="next-project__title">AssetiQ Ecosystem <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__intro">
+          <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>SHANJEEV S<span class="brand__dot">.</span></span></a>
+          <p>UX/UI Designer working across enterprise UX, IoT products and design systems — making complex products feel simple.</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Sitemap</span>
+          <ul>
+            <li><a class="link-underline" href="../index.html">Home</a></li>
+            <li><a class="link-underline" href="../work.html">Work</a></li>
+            <li><a class="link-underline" href="../about.html">About</a></li>
+            <li><a class="link-underline" href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Case studies</span>
+          <ul>
+            <li><a class="link-underline" href="../projects/assetiq-installation.html">AssetiQ 3.0</a></li>
+            <li><a class="link-underline" href="../projects/assetiq-ecosystem.html">AssetiQ Ecosystem</a></li>
+            <li><a class="link-underline" href="../projects/friction-design-system.html">Friction</a></li>
+            <li><a class="link-underline" href="../projects/matrix.html">Matrix</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Elsewhere</span>
+          <ul>
+            <li><a class="link-underline" href="mailto:shanjeevsam@gmail.com" data-link="email" data-pending-label="Email not added yet">Email</a></li>
+            <li><a class="link-underline" href="https://www.linkedin.com/in/shanjeev-s" target="_blank" rel="noopener noreferrer" data-link="linkedin" data-pending-label="LinkedIn not added yet">LinkedIn</a></li>
+            <li><a class="link-underline" href="https://github.com/SHANJEEV-S" target="_blank" rel="noopener noreferrer" data-link="github" data-pending-label="GitHub not added yet">GitHub</a></li>
+            <li><a class="link-underline" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span class="mono">© <span data-year>2026</span> Shanjeev S.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
+  <div id="live-region" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/interactions.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Original source photo (the site uses assets/images/shanjeev-portrait.webp)
+Professional Indian Corporate Headshot.png
+
+# Local QA / OS / tooling files
+_qa-*.html
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+assets/AssetiQ Ecosystem/
+
+# Source exports — now in ../Portfolio-source; ignored here in case they are copied back
+assets/Matrix/
+assets/Friction/
+assets/images/shanjeev-portrait-cutout.png
+
+# Reference PDFs (the published resume goes in assets/resume/)
+assets/*.pdf

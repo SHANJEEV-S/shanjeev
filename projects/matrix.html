@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../" data-accent="pink">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matrix — Project Management System — Shanjeev S., UX/UI Designer</title>
+  <meta name="description" content="Case study: Matrix, a project management app and the reference application for the Friction Design System. Every component comes from Friction.">
+  <meta name="author" content="Shanjeev S.">
+  <meta name="theme-color" content="#F6F4EF">
+  <!-- Open Graph / social. URLs are absolute (required by link previews); update the base if the site address changes. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shanjeev S. — UX/UI Designer">
+  <meta property="og:title" content="Matrix — Project Management System — Shanjeev S., UX/UI Designer">
+  <meta property="og:description" content="Case study: Matrix, a project management app and the reference application for the Friction Design System. Every component comes from Friction.">
+  <meta property="og:image" content="https://shanjeev-s.github.io/shanjeev/assets/images/og-matrix.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cover of the Matrix case study: a project dashboard and timeline.">
+  <meta property="og:url" content="https://shanjeev-s.github.io/shanjeev/projects/matrix.html">
+  <link rel="canonical" href="https://shanjeev-s.github.io/shanjeev/projects/matrix.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Matrix — Project Management System — Shanjeev S., UX/UI Designer">
+  <meta name="twitter:description" content="Case study: Matrix, a project management app and the reference application for the Friction Design System. Every component comes from Friction.">
+  <meta name="twitter:image" content="https://shanjeev-s.github.io/shanjeev/assets/images/og-matrix.jpg">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Shanjeev S. — home"><span class="brand__mark" aria-hidden="true"></span><span>SHANJEEV S<span class="brand__dot">.</span></span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home<sup aria-hidden="true">01</sup></a></li>
+          <li><a href="../work.html" aria-current="page">Work<sup aria-hidden="true">02</sup></a></li>
+          <li><a href="../about.html">About<sup aria-hidden="true">03</sup></a></li>
+          <li><a href="../contact.html">Contact<sup aria-hidden="true">04</sup></a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle colour theme"><svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Site menu">
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu__links">
+        <li><a href="../index.html"><span>01</span>Home</a></li>
+        <li><a href="../work.html" aria-current="page"><span>02</span>Work</a></li>
+        <li><a href="../about.html"><span>03</span>About</a></li>
+        <li><a href="../contact.html"><span>04</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span class="mono">UX/UI Designer · Tamil Nadu, India</span>
+      <a class="resume-link" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span data-pending-text="Resume soon">Resume</span></a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="cs-hero container" aria-labelledby="cs-title">
+      <div class="cs-hero__top">
+        <ol class="breadcrumb mono">
+          <li><a href="../work.html">Work</a></li>
+          <li aria-current="page">Matrix</li>
+        </ol>
+        <span class="mono">Case study 04 / 04</span>
+      </div>
+      <div class="cs-hero__grid">
+        <span class="cs-hero__num">(04)</span>
+        <h1 class="h1 cs-hero__title" id="cs-title" data-reveal>Matrix — <em>Project Management</em></h1>
+        <p class="lede cs-hero__lede reveal" style="--d:.1s">A project management app built to put my Friction Design System to work — every component on every screen comes from Friction.</p>
+        <div class="cs-hero__status reveal" style="--d:.15s"><span class="status"><span class="status__dot" style="background:var(--accent);box-shadow:0 0 0 4px var(--accent-tint)"></span>Personal project</span></div>
+      </div>
+      <dl class="cs-meta reveal" style="--d:.2s">
+        <div><dt class="mono">Role</dt><dd>UI design · AI-assisted development</dd></div>
+        <div><dt class="mono">Type</dt><dd>Web application</dd></div>
+        <div><dt class="mono">Design system</dt><dd>Friction · Matrix brand mode</dd></div>
+        <div><dt class="mono">Built with</dt><dd>Claude Code</dd></div>
+      </dl>
+      <figure class="cs-cover reveal-mask">
+        <img src="../assets/images/matrix/cover.webp" alt="Matrix dashboard and project timeline screens in the pink Matrix brand, shown in browser windows." width="1600" height="1200" fetchpriority="high">
+      </figure>
+    </section>
+
+    <div class="container cs-layout">
+      <nav class="cs-toc" aria-label="Case study sections">
+        <span class="mono">Contents</span>
+        <ol>
+            <li><a href="#overview"><span>01</span>Overview</a></li>
+            <li><a href="#why"><span>02</span>Why build it</a></li>
+            <li><a href="#role"><span>03</span>My role</a></li>
+            <li><a href="#system"><span>04</span>One system, every screen</a></li>
+            <li><a href="#screens"><span>05</span>Key screens</a></li>
+            <li><a href="#build"><span>06</span>Building with Claude Code</a></li>
+            <li><a href="#learnings"><span>07</span>Learnings</a></li>
+        </ol>
+      </nav>
+      <div class="cs-content">
+          <div class="cs-glance reveal">
+            <div class="cs-glance__title"><span class="mono">At a glance</span><span class="mono">Matrix</span></div>
+            <dl aria-label="At a glance">
+              <div><dt class="mono">Challenge</dt><dd>Prove that a design system holds up in a real product — not just on a component sheet.</dd></div>
+              <div><dt class="mono">My role</dt><dd>UI design of every screen, composed only from Friction components, and AI-assisted development with Claude Code.</dd></div>
+              <div><dt class="mono">What’s inside</dt><dd>Dashboard, board, timeline, calendar, projects, reports, team and settings — one set of components doing many jobs.</dd></div>
+              <div><dt class="mono">Status</dt><dd>Personal reference project. People, companies and numbers are sample data.</dd></div>
+            </dl>
+          </div>
+                    <section class="cs-section" id="overview" aria-labelledby="overview-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">01 — Overview</span>
+              <h2 class="h2" id="overview-h">Overview</h2>
+            </header>
+            <div class="prose">
+              <p><strong>Matrix</strong> is a project management application and the reference app for my <a class="link-underline" href="friction-design-system.html" style="color:var(--accent-ink)">Friction Design System</a>. Every component in it — buttons, inputs, tabs, cards, tables, badges, progress bars, alerts, toggles, charts and navigation — comes from Friction. Nothing is drawn as a one-off for a single screen.</p>
+              <p>Matrix wears Friction’s <strong>Matrix brand mode</strong> — a pink primary with amber and teal supporting ramps. Switching the Brand mode in Friction re-skins every component; the components themselves don’t change.</p>
+              <p>It covers what a real team tool needs: a dashboard, a project list, a kanban board, a timeline, a calendar, a team view, reports and settings. That range is the point — it shows the system working far beyond a component sheet.</p>
+            </div>
+            <div class="callout mt-4"><span class="mono">Personal project · sample data</span><span>Matrix is a personal reference project. The people, companies, projects and numbers in the screens are sample data, not real users or results.</span></div>
+          </section>
+
+          <section class="cs-section" id="why" aria-labelledby="why-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">02 — Why build it</span>
+              <h2 class="h2" id="why-h">A design system needs a product to prove itself.</h2>
+            </header>
+            <div class="prose">
+              <p>Components in a library always look good on their own. The real test is a product with dashboards, dense tables, forms, alerts and charts. Building Matrix showed where Friction held up and which patterns a full product actually asks for.</p>
+              <p>Project management was a good fit: it’s familiar enough that the design system — not the domain — is the interesting part.</p>
+            </div>
+          </section>
+
+          <section class="cs-section" id="role" aria-labelledby="role-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">03 — My role</span>
+              <h2 class="h2" id="role-h">Design and AI-assisted development.</h2>
+            </header>
+            <div class="role-grid">
+              <div class="role-card"><span class="mono">Design</span><ul><li>UI design of every screen</li><li>Composing screens only from Friction components</li><li>Checking each screen against the system</li></ul></div>
+              <div class="role-card"><span class="mono">Build</span><ul><li>AI-assisted development with Claude Code</li><li>Implementing Friction’s tokens in code</li><li>Iterating design and build together</li></ul></div>
+            </div>
+          </section>
+
+          <section class="cs-section" id="system" aria-labelledby="system-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">04 — One system, every screen</span>
+              <h2 class="h2" id="system-h">The same components, doing different jobs.</h2>
+            </header>
+            <div class="prose" style="margin-bottom:2rem"><p>The clearest proof is repetition. The same Friction components appear across very different screens — only their content changes.</p></div>
+            <div class="reuse reveal">
+              <div class="reuse__row">
+                <div class="reuse__head"><span class="mono">Stat card</span><p>Label, value, trend badge and sparkline.</p></div>
+                <div class="reuse__items"><figure><img src="../assets/images/matrix/reuse-stat-dashboard.webp" alt="Stat card on the Dashboard: Active projects, 12." width="280" height="226" loading="lazy" decoding="async"><figcaption class="mono">Dashboard</figcaption></figure><figure><img src="../assets/images/matrix/reuse-stat-reports.webp" alt="The same stat card on Reports: Tasks completed, 1,284." width="280" height="226" loading="lazy" decoding="async"><figcaption class="mono">Reports</figcaption></figure></div>
+              </div>
+              <div class="reuse__row">
+                <div class="reuse__head"><span class="mono">Progress bar</span><p>One component, colour-coded by status.</p></div>
+                <div class="reuse__items"><figure><img src="../assets/images/matrix/reuse-progress-dashboard.webp" alt="Progress bars in the Dashboard project-health card." width="384" height="140" loading="lazy" decoding="async"><figcaption class="mono">Dashboard · project health</figcaption></figure><figure><img src="../assets/images/matrix/reuse-progress-projects.webp" alt="Progress bars with status dots in the Projects table." width="320" height="148" loading="lazy" decoding="async"><figcaption class="mono">Projects · table</figcaption></figure><figure><img src="../assets/images/matrix/reuse-progress-team.webp" alt="A workload progress bar on a Team member card." width="248" height="46" loading="lazy" decoding="async"><figcaption class="mono">Team · workload</figcaption></figure></div>
+              </div>
+              <div class="reuse__row">
+                <div class="reuse__head"><span class="mono">Buttons</span><p>Secondary and primary, with and without icons.</p></div>
+                <div class="reuse__items"><figure><img src="../assets/images/matrix/reuse-buttons-dashboard.webp" alt="Invite team and New project buttons on the Dashboard." width="262" height="54" loading="lazy" decoding="async"><figcaption class="mono">Dashboard</figcaption></figure><figure><img src="../assets/images/matrix/reuse-buttons-reports.webp" alt="Schedule email and Export report buttons on Reports." width="296" height="54" loading="lazy" decoding="async"><figcaption class="mono">Reports</figcaption></figure></div>
+              </div>
+            </div>
+            <ul class="tag-list mt-4" aria-label="Friction components used in Matrix">
+              <li class="tag">Sidebar navigation</li><li class="tag">Buttons</li><li class="tag">Inputs &amp; selects</li><li class="tag">Tabs</li><li class="tag">Segmented control</li><li class="tag">Cards</li><li class="tag">Data table</li><li class="tag">Badges &amp; status</li><li class="tag">Progress bars</li><li class="tag">Avatars</li><li class="tag">Alerts</li><li class="tag">Toggles</li><li class="tag">Charts</li>
+            </ul>
+          </section>
+
+          <section class="cs-section" id="screens" aria-labelledby="screens-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">05 — Key screens</span>
+              <h2 class="h2" id="screens-h">From overview to detail.</h2>
+            </header>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/dashboard.webp" alt="Matrix dashboard: four stat cards, a monthly task throughput bar chart, project health progress bars, a task list and a recent activity feed." width="1440" height="1442" loading="lazy" decoding="async"></div>
+              <figcaption><span>Dashboard — stat cards, a bar chart, project health, tasks and activity on one page.</span><span class="mono">Sample data</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/board.webp" alt="Matrix kanban board for the Website Redesign project, with To do, In progress, In review and Done columns of task cards." width="1440" height="1024" loading="lazy" decoding="async"></div>
+              <figcaption><span>Board — task cards with priority badges, tags, due dates and avatars.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/timeline.webp" alt="Matrix timeline: a Gantt chart of project tasks over six weeks, colour-coded by category, with a Today marker and a launch milestone." width="1440" height="1032" loading="lazy" decoding="async"></div>
+              <figcaption><span>Timeline — a Gantt view with categories, a Today line and milestones.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/calendar.webp" alt="Matrix calendar: a month view with colour-coded events, a mini calendar and a list of upcoming deadlines." width="1440" height="1042" loading="lazy" decoding="async"></div>
+              <figcaption><span>Calendar — a month view with colour-coded events and the next deadlines alongside.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/reports.webp" alt="Matrix reports: stat cards, a velocity line chart, a work-by-status donut, a workload stacked bar chart and delivery-health gauges." width="1440" height="1307" loading="lazy" decoding="async"></div>
+              <figcaption><span>Reports — the chart set: line, donut, stacked bar and gauges.</span></figcaption>
+            </figure>
+            <div class="screens-pair">
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/projects.webp" alt="Matrix projects table with owner, status, progress, due date and priority columns." width="1440" height="1024" loading="lazy" decoding="async"></div>
+              <figcaption><span>Projects — the data table, with status, progress and priority.</span></figcaption>
+            </figure>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/team.webp" alt="Matrix team page with an over-capacity warning alert and member cards showing workload." width="1440" height="1243" loading="lazy" decoding="async"></div>
+              <figcaption><span>Team — member cards and a warning alert.</span></figcaption>
+            </figure>
+            </div>
+            <figure class="cs-figure cs-figure--full reveal">
+              <div class="cs-figure__frame"><img src="../assets/images/matrix/settings.webp" alt="Matrix settings: workspace profile form, notification toggles, project defaults, plan usage, integrations and a danger zone." width="1440" height="1599" loading="lazy" decoding="async"></div>
+              <figcaption><span>Settings — forms, selects, toggles, integrations and a danger zone.</span></figcaption>
+            </figure>
+          </section>
+
+          <section class="cs-section" id="build" aria-labelledby="build-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">06 — Building with Claude Code</span>
+              <h2 class="h2" id="build-h">From tokens to a working app.</h2>
+            </header>
+            
+            <div class="prose">
+              <p>Matrix was built through AI-assisted development with Claude Code. Starting from Friction’s tokens meant the generated interface inherited the system’s decisions — colour, spacing, type — instead of inventing its own. My role was to direct, review and refine: deciding what to build, checking every screen against the design system, and correcting where implementation drifted from intent.</p>
+            </div>
+          </section>
+
+          <section class="cs-section" id="learnings" aria-labelledby="learnings-h">
+            <header class="cs-section__head reveal">
+              <span class="cs-section__num">07 — Learnings</span>
+              <h2 class="h2" id="learnings-h">Learnings</h2>
+            </header>
+            
+            <ul class="learnings" role="list">
+              <li><strong>A reference app keeps a system honest.</strong><span>If a screen needs a one-off component, either the system is missing something or the screen is.</span></li>
+              <li><strong>Range matters more than polish.</strong><span>Tables, charts, alerts and forms test a system far harder than a single landing page.</span></li>
+              <li><strong>Tokens make AI output consistent.</strong><span>A clear token set gives AI-assisted development a shared vocabulary to follow.</span></li>
+              <li><strong>Review is design work.</strong><span>Directing and reviewing generated code is as much a design skill as a technical one.</span></li>
+            </ul>
+          </section>
+      </div>
+    </div>
+
+    <div class="container">
+      <nav class="cs-pager" aria-label="More case studies">
+        <a href="friction-design-system.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Previous · Friction</a>
+        <a href="../work.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>All work</a>
+      </nav>
+      <a class="next-project" href="assetiq-installation.html">
+        <span class="next-project__label"><span class="mono">Back to the first case study</span><span class="mono">(01)</span></span>
+        <span class="next-project__title">AssetiQ 3.0 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__intro">
+          <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>SHANJEEV S<span class="brand__dot">.</span></span></a>
+          <p>UX/UI Designer working across enterprise UX, IoT products and design systems — making complex products feel simple.</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Sitemap</span>
+          <ul>
+            <li><a class="link-underline" href="../index.html">Home</a></li>
+            <li><a class="link-underline" href="../work.html">Work</a></li>
+            <li><a class="link-underline" href="../about.html">About</a></li>
+            <li><a class="link-underline" href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Case studies</span>
+          <ul>
+            <li><a class="link-underline" href="../projects/assetiq-installation.html">AssetiQ 3.0</a></li>
+            <li><a class="link-underline" href="../projects/assetiq-ecosystem.html">AssetiQ Ecosystem</a></li>
+            <li><a class="link-underline" href="../projects/friction-design-system.html">Friction</a></li>
+            <li><a class="link-underline" href="../projects/matrix.html">Matrix</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <span class="mono">Elsewhere</span>
+          <ul>
+            <li><a class="link-underline" href="mailto:shanjeevsam@gmail.com" data-link="email" data-pending-label="Email not added yet">Email</a></li>
+            <li><a class="link-underline" href="https://www.linkedin.com/in/shanjeev-s" target="_blank" rel="noopener noreferrer" data-link="linkedin" data-pending-label="LinkedIn not added yet">LinkedIn</a></li>
+            <li><a class="link-underline" href="https://github.com/SHANJEEV-S" target="_blank" rel="noopener noreferrer" data-link="github" data-pending-label="GitHub not added yet">GitHub</a></li>
+            <li><a class="link-underline" data-link="resume" data-pending-label="Resume PDF not added yet" aria-disabled="true">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span class="mono">© <span data-year>2026</span> Shanjeev S.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
+  <div id="live-region" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/interactions.js"></script>
+</body>
+</html>
